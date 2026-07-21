@@ -11,7 +11,7 @@
 
 - 📝 I regularly write articles on [Intresting stuffs](Intresting stuffs)
 
-- 💬 Ask me about **HTML,Computer Networks,also basics abt jav**
+- 💬 Ask me about **Computer Networks,also basics in Python**
 
 - 📫 How to reach me **karpagammagaprak@gmail.com**
 
