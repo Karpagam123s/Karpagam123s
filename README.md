@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Capstone project**
 
-- 🌱 I’m currently learning **Java,PHP**
+- 🌱 I’m currently learning **Python,HTML
 
 - 👯 I’m looking to collaborate on **New innovative collab ideas**
 
